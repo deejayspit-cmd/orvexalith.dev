@@ -10,5 +10,5 @@ run_worker_first = true
 [triggers]
 crons = ["0 */6 * * *"]
 [[kv_namespaces]]
-binding = "CATALOG"
+binding = "ORVEXALITH_CATALOG"
 id = "0578c0f0cbeb45f89e385d569c587169"
