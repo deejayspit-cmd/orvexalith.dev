@@ -11,4 +11,4 @@ run_worker_first = true
 crons = ["0 */6 * * *"]
 [[kv_namespaces]]
 binding = "CATALOG"
-id = "REMPLACER_PAR_ID_KV"
+id = "0578c0f0cbeb45f89e385d569c587169"
