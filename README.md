@@ -1,0 +1,11 @@
+# Orvexalith — installation unique sans GitHub
+Décompresser l'archive, installer Node.js LTS, ouvrir un terminal dans le dossier et lancer `node installer.mjs`. Autoriser Cloudflare dans le navigateur, puis saisir la nouvelle clé Awin à l'invite Wrangler (jamais dans le code). Le script crée le KV, déploie le Worker et configure le secret. Si une étape échoue, lire le message et corriger avant de relancer. Un projet existant nommé orvexalith peut être mis à jour : vérifier le compte et le projet avant exécution.
+Les URL workers.dev et de prévisualisation sont désactivées par défaut. Configurer Cloudflare Access avant d'associer orvexalith.com et vérifier que toutes les routes sont protégées. Compléter les mentions légales et vérifier le statut de l'activité avant lancement commercial. Aucun compte n'a été modifié par la création de cette archive.
+14 liens partenaires, 11 flux classiques, maximum 1000 produits par flux. Les quatre autres flux ne sont pas intégrés. Catalogue initial vide, cron toutes les six heures. Import réel, liens et déploiement non vérifiés. Les gros flux peuvent dépasser les limites Worker. Le script est préparé mais non testé sur un compte Cloudflare réel. Ne pas importer ce ZIP dans Pages Direct Upload : ce service ne configure pas le cron Worker ni les secrets.
+
+## Mentions légales
+Liens discrets de 13 px dans le pied de page. Les textes restent provisoires : compléter identité, contact, hébergeur et paramètres RGPD réels. Ne pas ouvrir publiquement avant validation. Les images externes peuvent transmettre des données techniques.
+
+## Protection et vérification
+Le Worker refuse toute requête sans authentification HTTP Basic (utilisateur orvexalith, mot de passe généré par l’installateur). Conserver ce mot de passe hors du ZIP. Utiliser HTTPS uniquement. Les URL workers.dev et preview sont désactivées ; associer un domaine de test dans Cloudflare, puis vérifier l'accès avec et sans mot de passe. Ne pas ouvrir commercialement avant finalisation juridique.
+Les liens partenaires ont été contrôlés syntaxiquement, pas leurs redirections réelles. Les flux et les limites Cloudflare doivent être testés sur le compte. Les prix et stocks dépendent des champs fournis par Awin ; aucune devise ne doit être supposée.

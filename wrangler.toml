@@ -1,0 +1,14 @@
+name = "orvexalith"
+main = "worker.js"
+workers_dev = false
+preview_urls = false
+compatibility_date = "2026-12-01"
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+[triggers]
+crons = ["0 */6 * * *"]
+[[kv_namespaces]]
+binding = "CATALOG"
+id = "REMPLACER_PAR_ID_KV"

@@ -1,0 +1,80 @@
+[
+  {
+    "id": 46851,
+    "feed": "92363",
+    "language": "English",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/92363/format/csv/language/en/delimiter/%2C/compression/gzip/adultcontent/0/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cproduct_name%2Cdescription%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Csearch_price%2Cdelivery_cost%2Cproduct_type%2Ccolour%2Csize_stock_amount%2Cproduct_GTIN/"
+  },
+  {
+    "id": 48247,
+    "feed": "104622",
+    "language": "English",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/104622/format/csv/language/en/delimiter/%2C/compression/gzip/adultcontent/0/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Ccustom_1%2Ccustom_2%2Csavings_percent%2Cstock_status/"
+  },
+  {
+    "id": 70050,
+    "feed": "92617",
+    "language": "English",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/92617/format/csv/language/en/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Cin_stock%2Ccustom_1%2Csavings_percent/"
+  },
+  {
+    "id": 70050,
+    "feed": "102437",
+    "language": "French",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/102437/format/csv/language/fr/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Cin_stock%2Ccustom_1%2Csavings_percent/"
+  },
+  {
+    "id": 70050,
+    "feed": "102439",
+    "language": "German",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/102439/format/csv/language/de/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Cin_stock%2Ccustom_1%2Csavings_percent/"
+  },
+  {
+    "id": 70050,
+    "feed": "102440",
+    "language": "Spanish",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/102440/format/csv/language/es/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Cin_stock%2Ccustom_1%2Csavings_percent/"
+  },
+  {
+    "id": 70050,
+    "feed": "102441",
+    "language": "Italian",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/102441/format/csv/language/it/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Cin_stock%2Ccustom_1%2Csavings_percent/"
+  },
+  {
+    "id": 70050,
+    "feed": "102443",
+    "language": "Dutch",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/102443/format/csv/language/nl/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cpromotional_text%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Crrp_price%2Cin_stock%2Ccustom_1%2Csavings_percent/"
+  },
+  {
+    "id": 102989,
+    "feed": "97006",
+    "language": "German",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/97006/format/csv/language/de/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cproduct_name%2Cdescription%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Cvalid_from%2Cvalid_to%2Ccurrency%2Csearch_price%2Cin_stock%2Ccolour%2Cproduct_short_description%2Cmerchant_product_category_path%2Csavings_percent%2Cstock_status/"
+  },
+  {
+    "id": 119703,
+    "feed": "109975",
+    "language": "English",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/109975/format/csv/language/en/delimiter/%2C/compression/gzip/adultcontent/0/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cproduct_name%2Cdescription%2Cmerchant_deep_link%2Cmerchant_image_url%2Csearch_price%2Cin_stock%2Ccondition%2Cparent_product_id%2Cmerchant_product_second_category%2Cproduct_GTIN/"
+  },
+  {
+    "id": 132138,
+    "feed": "119682",
+    "language": "Spanish",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/119682/format/csv/language/es/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cmerchant_deep_link%2Cmerchant_image_url%2Csearch_price%2Cstock_quantity%2Ccondition%2Cstock_status/"
+  },
+  {
+    "id": 117907,
+    "feed": "115181",
+    "language": "English",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/115181/format/csv/language/en/delimiter/%2C/compression/gzip/adultcontent/1/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cean%2Cmpn%2Cproduct_name%2Cdescription%2Cmerchant_deep_link%2Cmerchant_image_url%2Cdelivery_time%2Ccurrency%2Csearch_price%2Cdelivery_cost%2Cin_stock%2Cstock_quantity%2Ccondition%2Cproduct_type%2Ccolour%2Calternate_image%2Cproduct_price_old%2Calternate_image_two%2Calternate_image_three%2Calternate_image_four/"
+  },
+  {
+    "id": 126061,
+    "feed": "115718",
+    "language": "German",
+    "url": "https://productdata.awin.com/datafeed/download/apikey/{KEY}/fid/115718/format/csv/language/de/delimiter/%2C/compression/gzip/columns/data_feed_id%2Cmerchant_id%2Cmerchant_name%2Caw_product_id%2Caw_deep_link%2Caw_image_url%2Caw_thumb_url%2Ccategory_id%2Ccategory_name%2Cbrand_id%2Cbrand_name%2Cmerchant_product_id%2Cmerchant_category%2Cmpn%2Cproduct_name%2Cdescription%2Cmerchant_deep_link%2Cmerchant_image_url%2Csearch_price%2Cdelivery_cost%2Cin_stock%2Ccondition/"
+  }
+]
